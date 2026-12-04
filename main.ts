@@ -248,8 +248,8 @@ function panel(x: number, y: number, w: number, h: number): void {
 cv.fillRect(M, M, CW, 152, NAVY);
 cv.textCenter(M, 44, CW, 'THE WORLD IN ONE DAY', 6, WHITE);
 cv.fillRect(M + 60, 108, CW - 120, 3, GOLD);
-cv.textCenter(M, 122, CW, 'FRIDAY 4 DECEMBER 2026', 4, GOLD_LT);
-cv.textCenter(M, 152, CW, 'FIVE STORIES FROM AROUND THE GLOBE', 2, [200, 210, 225, 255]);
+cv.textCenter(M, 114, CW, 'FRIDAY 4 DECEMBER 2026', 4, GOLD_LT);
+cv.textCenter(M, 150, CW, 'SIX STORIES FROM AROUND THE GLOBE', 2, [200, 210, 225, 255]);
 
 // ----- lead story: Kyiv -----
 const LY = 192, LH = 308;
@@ -257,7 +257,7 @@ panel(M, LY, 624, LH);
 kicker(M + 16, LY + 16, 'UKRAINE - WAR IN EUROPE');
 cv.text(M + 16, LY + 46, 'MISSILE HITS', 7, INK);
 cv.text(M + 16, LY + 102, 'KYIV MALL', 7, INK);
-cv.fillRect(M + 16, LY + 162, 470, 34, RED);
+cv.fillRect(M + 16, LY + 162, 560, 34, RED);
 cv.text(M + 28, LY + 170, '4 KILLED IN DAYTIME STRIKE', 3, WHITE);
 cv.para(M + 16, LY + 210, 592, 'THIRD STRAIGHT DAY OF DAYTIME ATTACKS ON KYIV.', 2, [60, 60, 58, 255]);
 // skyline scene strip
